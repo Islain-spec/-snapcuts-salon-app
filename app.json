@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Snapcuts",
+    "slug": "mbofung-salon-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.snapcuts.salonapp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0f1419"
+      },
+      "package": "com.snapcuts.salonapp"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "faa0dd5b-d6b0-4e12-be45-cf5f0352aa16"
+      }
+    },
+    "plugins": [
+    ]
+  }
+}
